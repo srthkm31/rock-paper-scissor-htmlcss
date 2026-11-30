@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rock Paper Scissors</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="game">
+    <h1>Rock Paper Scissors</h1>
+
+    <section class="scoreboard" aria-label="Scoreboard">
+      <div class="score-item">
+        <span class="score-label">You</span>
+        <strong class="score-value" id="player-score">0</strong>
+      </div>
+      <div class="score-item">
+        <span class="score-label">Draws</span>
+        <strong class="score-value" id="draw-score">0</strong>
+      </div>
+      <div class="score-item">
+        <span class="score-label">CPU</span>
+        <strong class="score-value" id="cpu-score">0</strong>
+      </div>
+    </section>
+
+    <section class="arena" aria-live="polite">
+      <div class="picks">
+        <div class="pick">
+          <span class="pick-label">You</span>
+          <span class="pick-choice" id="player-pick">—</span>
+        </div>
+        <span class="vs">vs</span>
+        <div class="pick">
+          <span class="pick-label">CPU</span>
+          <span class="pick-choice" id="cpu-pick">—</span>
+        </div>
+      </div>
+
+      <p class="result" id="result">Choose a move</p>
+      <p class="detail" id="detail"></p>
+    </section>
+
+    <section class="choices" aria-label="Moves">
+      <button type="button" class="choice-btn" data-move="rock">Rock</button>
+      <button type="button" class="choice-btn" data-move="paper">Paper</button>
+      <button type="button" class="choice-btn" data-move="scissors">Scissors</button>
+    </section>
+
+    <button type="button" class="reset-btn" id="reset-btn">Reset</button>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
